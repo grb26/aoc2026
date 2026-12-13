@@ -6,11 +6,8 @@ https://adventofcode.com/{year}/day/{day}
 
 from aoc import Test, example  # noqa: F401
 
-EXAMPLE = """
-"""
-
 # Test(input, expected, **params). expected=None just shows what you got.
-# params are passed to part1/part2 for that test only, e.g. Test(EXAMPLE, 22, size=7)
+# params are passed to part1/part2 for that test only, e.g. Test("exampleinput", 22, size=7)
 # Prefer not to commit AoC's text? Use example("day{day:02}") -> inputs/{year}/examples/day{day:02}.txt
 TESTS_1 = [
     Test(example("day{day:02}"), None),
