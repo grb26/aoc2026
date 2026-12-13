@@ -30,10 +30,10 @@ def parse(data: str):
     return data.splitlines()
 
 
-def part1(data):
+def part1(data: list[str]):
     raise NotImplementedError
 
 
-def part2(data):
+def part2(data: list[str]):
     raise NotImplementedError
 '''
