@@ -1,0 +1,7 @@
+# Advent of Code inputs are personal and the author asks that they not be shared.
+inputs/
+# Session cookie
+.env
+__pycache__/
+*.egg-info/
+.venv/
